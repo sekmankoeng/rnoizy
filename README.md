@@ -19,6 +19,16 @@ A Rust rewrite of [noizy](https://github.com/dwisiswant0/noizy): a drop-in repla
 - **Reset** stops every playing sound; `SIGHUP` also resets
 - `Quit` or `SIGINT`/`SIGTERM` stops playback and exits cleanly
 
+## Documentation
+
+Full design and requirements documents are in [docs/README.md](docs/README.md):
+
+- [Software requirements specification](docs/01-requirements.md)
+- [Architecture design](docs/02-architecture-design.md)
+- [Detailed design and Rust primer](docs/03-detailed-design.md)
+- [Build and deployment guide](docs/04-build-deployment.md)
+- [Verification and test report](docs/05-verification.md)
+
 ## Installation
 
 ### Dependencies
