@@ -1,11 +1,11 @@
 # rnoizy
 
 ```
- _ _         rnoizy
-| \ |___<*>.___ _ _ 
-|   / x \ | / /| | |
-|_\_\___/_|/___'_. |
-               <___'
+ ___  _ _         rnoizy
+| x \| \ |___<*>.___ _ _
+|   /|   / x \ | / /| | |
+|_\_\|_\_\___/_|/___'_. |
+                    <___'
 ```
 
 A Rust rewrite of [noizy](https://github.com/dwisiswant0/noizy): a drop-in replacement for Apple Hearing - Background Sounds with 30 background sounds packed into a single binary.

@@ -14,11 +14,11 @@ use log::{debug, error};
 use crate::branding::{APP_DESCRIPTION, APP_NAME, APP_VERSION};
 
 const BANNER: &str = r#"
- _ _         __VERSION__
-| \ |___<*>.___ _ _ 
-|   / x \ | / /| | |
-|_\_\___/_|/___'_. |
-               <___'
+ ___  _ _         __VERSION__
+| x \| \ |___<*>.___ _ _
+|   /|   / x \ | / /| | |
+|_\_\|_\_\___/_|/___'_. |
+                    <___'
 "#;
 
 fn init_logging() {
